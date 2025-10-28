@@ -1,0 +1,15 @@
+.tabs {
+      display: flex;
+      border-bottom: 1px solid #ccc;
+    }
+    .tab {
+      padding: 10px 20px;
+      cursor: pointer;
+      background-color: #eee;
+      margin-right: 5px;
+      border-radius: 4px 4px 0 0;
+    }
+    .active-tab {
+      background-color: #4285f4;
+      color: white;
+    }
